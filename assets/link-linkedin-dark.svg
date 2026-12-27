@@ -1,18 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="202" height="34" viewBox="0 0 202 34" role="img" aria-label="linkedin: in/yucifer">
-<title>linkedin: in/yucifer</title>
-<defs>
-  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
-  </linearGradient>
-  <linearGradient id="accv" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/>
-  </linearGradient>
-</defs>
-<style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-  
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-</style>
-<rect x=".5" y=".5" width="201" height="33" rx="17" fill="#0b0f17" stroke="#1e2838"/>
-<text x="16" y="21.5" class="mono" font-size="12" fill="#7d8590">linkedin</text><text x="88.0" y="21.5" class="mono" font-size="12" fill="#e6edf3">in/yucifer</text><path d="M178 21 l7 -7 m-5 0 h5 v5" fill="none" stroke="url(#acc)" stroke-width="1.6" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="40" viewBox="0 0 118 40" role="img"><title>LinkedIn</title><style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><path id="b49" d="M66 729H198V0H66Z"/><path id="b4c" d="M66 729H198V118H546V0H66Z"/><path id="b64" d="M36 266Q36 352 62 414Q88 476 136 509Q183 542 246 542Q307 542 351 512Q395 483 412 433H417L416 746H541V0H423L418 100H413Q395 50 351 20Q307 -9 246 -9Q183 -9 136 24Q88 57 62 119Q36 181 36 266ZM416 244V288Q416 354 383 396Q350 439 293 439Q230 439 196 394Q163 348 163 266Q163 185 196 140Q229 94 290 94Q349 94 382 136Q416 178 416 244Z"/><path id="b65" d="M29 263Q29 347 60 410Q91 473 148 508Q206 542 283 542Q404 542 469 469Q534 396 534 274Q534 252 533 240H153Q153 167 189 126Q225 86 287 86Q381 86 406 163H528Q514 83 449 37Q384 -9 287 -9Q207 -9 148 24Q90 58 60 120Q29 181 29 263ZM408 320Q405 381 372 414Q338 447 282 447Q227 447 193 412Q159 378 154 319Z"/><path id="b69" d="M57 532H182V0H57ZM45 679Q45 710 66 730Q88 751 120 751Q153 751 174 730Q196 710 196 679Q196 648 174 628Q153 607 120 607Q88 607 66 628Q45 648 45 679Z"/><path id="b6b" d="M295 187 262 238 184 159V0H59V746H184V301L228 351L398 532H547L351 325L559 0H414Z"/><path id="b6e" d="M57 532H177L181 428H186Q207 483 252 512Q297 542 354 542Q438 542 486 488Q534 433 534 320V0H410V292Q410 367 385 402Q360 438 306 438Q251 438 216 398Q182 357 182 294V0H57Z"/></defs><rect x=".5" y=".5" width="117" height="39" rx="6" fill="#151b23" stroke="#3d444d"/><path transform="translate(16 11) scale(0.7500)" fill="#4a9be8" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/><g transform="translate(43 25.5) scale(0.0150 -0.0150)" fill="#f0f6fc" ><use href="#b4c" x="0"/><use href="#b69" x="550"/><use href="#b6e" x="789"/><use href="#b6b" x="1376"/><use href="#b65" x="1913"/><use href="#b64" x="2478"/><use href="#b49" x="3078"/><use href="#b6e" x="3342"/></g></svg>

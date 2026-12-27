@@ -1,18 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="230" height="34" viewBox="0 0 230 34" role="img" aria-label="email: ysfsmdc@gmail.com">
-<title>email: ysfsmdc@gmail.com</title>
-<defs>
-  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
-  </linearGradient>
-  <linearGradient id="accv" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/>
-  </linearGradient>
-</defs>
-<style>
-  .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
-  
-  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-</style>
-<rect x=".5" y=".5" width="229" height="33" rx="17" fill="#0b0f17" stroke="#1e2838"/>
-<text x="16" y="21.5" class="mono" font-size="12" fill="#7d8590">email</text><text x="66.4" y="21.5" class="mono" font-size="12" fill="#e6edf3">ysfsmdc@gmail.com</text><path d="M206 21 l7 -7 m-5 0 h5 v5" fill="none" stroke="url(#acc)" stroke-width="1.6" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="40" viewBox="0 0 98 40" role="img"><title>Email</title><style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><path id="b45" d="M64 729H580V615H196V425H532V318H196V114H582V0H64Z"/><path id="b61" d="M36 266Q36 395 92 468Q149 542 246 542Q306 542 350 512Q395 483 413 432H417L422 532H540V0H422L417 101H413Q395 50 350 20Q306 -9 246 -9Q182 -9 134 24Q87 57 62 119Q36 181 36 266ZM416 245V287Q416 351 382 395Q348 439 291 439Q230 439 196 394Q163 349 163 266Q163 185 196 140Q229 94 289 94Q347 94 382 138Q416 181 416 245Z"/><path id="b69" d="M57 532H182V0H57ZM45 679Q45 710 66 730Q88 751 120 751Q153 751 174 730Q196 710 196 679Q196 648 174 628Q153 607 120 607Q88 607 66 628Q45 648 45 679Z"/><path id="b6c" d="M59 746H184V0H59Z"/><path id="b6d" d="M57 532H177L181 433H186Q206 485 251 514Q296 542 350 542Q473 542 510 426H515Q536 482 582 512Q629 542 688 542Q767 542 814 489Q862 436 862 324V0H738V297Q738 369 714 404Q691 438 640 438Q587 438 554 398Q522 359 522 299V0H397V297Q397 369 374 404Q350 438 299 438Q246 438 214 398Q181 359 181 299V0H57Z"/></defs><rect x=".5" y=".5" width="97" height="39" rx="6" fill="#151b23" stroke="#3d444d"/><path transform="translate(16 11) scale(0.7500)" fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/><g transform="translate(43 25.5) scale(0.0150 -0.0150)" fill="#f0f6fc" ><use href="#b45" x="0"/><use href="#b6d" x="599"/><use href="#b61" x="1514"/><use href="#b69" x="2111"/><use href="#b6c" x="2350"/></g></svg>

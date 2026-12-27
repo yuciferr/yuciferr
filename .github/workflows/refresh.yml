@@ -2,7 +2,7 @@ name: refresh profile
 
 on:
   schedule:
-    - cron: "23 3 * * *" # 06:23 Istanbul
+    - cron: "23 3 * * 1" # Mondays, 06:23 Istanbul
   workflow_dispatch:
   push:
     branches: [main]
@@ -27,8 +27,7 @@ jobs:
 
       - name: Render SVGs
         env:
-          # Optional METRICS_TOKEN (a fine-grained PAT, no scopes) only if the default token is rate limited.
-          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/build.py
 
       - name: Commit if changed
@@ -40,5 +39,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh profile assets"
+          git commit -m "chore: refresh skyline"
           git push
