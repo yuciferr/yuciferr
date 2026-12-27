@@ -357,7 +357,8 @@ def project(t, p, i):
 
 # ------------------------------------------------------------------ buttons
 
-LINKS = [("linkedin", "LinkedIn", "linkedin"), ("email", "Email", "gmail"), ("ckad", "ckad.celix.dev", "kubernetes")]
+LINKS = [("site", "yusuf.celix.dev", None), ("linkedin", "LinkedIn", "linkedin"), ("gitlab", "GitLab", "gitlab"),
+         ("email", "Email", "gmail"), ("ckad", "ckad.celix.dev", "kubernetes")]
 
 
 def button(t, label, lg):
@@ -366,7 +367,12 @@ def button(t, label, lg):
     a = Art(W, H, t, label)
     a.add(f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="{RADIUS}" fill="{t["panel"]}" stroke="{t["line"]}"/>')
     fill = {"linkedin": "#4a9be8"}.get(lg) if t["name"] == "dark" else None
-    a.add(a.logo(lg, 16, 11, 18, fill or a.brand(lg, t["panel"])), a.text(label, 43, 25.5, 15, t["fg"], "bold"))
+    if lg:
+        mark = a.logo(lg, 16, 11, 18, fill or a.brand(lg, t["panel"]))
+    else:  # the site's own mark: one container
+        I = Iso(a, 25, 11.4, 8.4)
+        mark = I.box(0, 0, -1, 1, 1, 1, t["orange"])
+    a.add(mark, a.text(label, 43, 25.5, 15, t["fg"], "bold"))
     return a
 
 
